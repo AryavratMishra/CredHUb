@@ -1,0 +1,22 @@
+{
+  "name": "@acad/backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Express API: issue, revoke and verify academic credentials",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test --test-concurrency=1 \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@acad/lib": "^0.1.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "ethers": "^6.17.0",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "qrcode": "^1.5.4"
+  }
+}
