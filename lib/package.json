@@ -1,0 +1,19 @@
+{
+  "name": "@acad/lib",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Crypto (SHA-256, AES-256-GCM, signatures) and IPFS storage building blocks",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./browser": "./src/browser.js"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "multiformats": "^13.4.2"
+  }
+}
